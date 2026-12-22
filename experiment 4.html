@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body>
+
+    <h2 align="center">Student Registration Form</h2>
+
+    <hr>
+
+    <form action="submit.html" method="post">
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+        placeholder="Enter your full name" required>
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email"
+        placeholder="Enter valid email address" required>
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password"
+        placeholder="Enter password" required>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+        <br><br>
+
+        <label>Course:</label>
+        <select name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="CSE">CSE</option>
+            <option value="AIML">CSE (AI & ML)</option>
+            <option value="IT">IT</option>
+            <option value="ECE">ECE</option>
+        </select>
+        <br><br>
+
+        <label>Contact No:</label>
+        <input type="tel" name="contact"
+        placeholder="Enter phone number" required>
+        <br><br>
+
+        <label>Address:</label>
+        <br>
+
+        <textarea name="address" rows="4" cols="40"
+        placeholder="Enter your address" required></textarea>
+
+        <br><br>
+
+        <input type="submit" value="Register">
+        <input type="reset" value="Clear">
+
+    </form>
+
+    <hr>
+
+    <p align="center">&copy; 2025 Student Registration Portal</p>
+
+</body>
+<footer> <P>Name- Nayan Sharma</P>
+<p> Admission No.- 2026B15310473</p> </footer>
+</html>
